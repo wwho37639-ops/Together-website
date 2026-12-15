@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "buildNumber": 14,
-  "notes": "Introducing TOGETHER Community: share photos and captions, connect through likes and comments, and show your chosen display name. Your private couple space stays separate.",
-  "apkUrl": "https://wwho37639-ops.github.io/Together-website/?refresh=beta-v1.0.0-5"
+  "version": "0.3.3",
+  "buildNumber": 15,
+  "notes": "TOGETHER Community: share photos and captions, connect through likes and comments, and show your chosen display name. Your private couple space stays separate.",
+  "apkUrl": "https://github.com/wwho37639-ops/Together-website/releases/download/beta-v1.0.0/app-release.apk"
 }
